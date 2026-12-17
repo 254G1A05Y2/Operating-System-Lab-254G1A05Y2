@@ -20,7 +20,7 @@ date
 date +%D
 ```
 # Output:
-![Date](WEEK-1/EXP-1A/images/date%d.png)
+![Date](WEEK-1/EXP-1A/images/date%25d.png)
 
 ```bash
 # 3. Display time only
@@ -28,7 +28,7 @@ date +%T
 ```
 
 # Output:
-![Time](WEEK-11/EXP-1A/images/date%t.png)
+![Time](WEEK-1/EXP-1A/images/date%25t.png)
 
 ```bash
 # 4. Display year
@@ -36,7 +36,7 @@ date +%Y
 ```
 
 # Output:
-![Year](WEEK-1/EXP-1A/images/date%y.png)
+![Year](WEEK-1/EXP-1A/images/date%25y.png)
 
 ```bash
 # 5. Display hour
@@ -44,7 +44,7 @@ date +%H
 ```
 
 # Output:
-![Hour](WEEK-1/EXP-1A/images/date%h.png)
+![Hour](WEEK-1/EXP-1A/images/date%25h.png)
 
 ```bash
 # 6. Display current month calendar
@@ -115,7 +115,7 @@ uname -n
 ```
 
 # Output:
-![Node Name](WEEK-1/EXP-1A/images/uname-n.png)
+![Node Name](WEEK-1/EXP-1A/images/umane-n.png)
 
 ```bash
 # 15. Display given text
@@ -123,7 +123,7 @@ echo "Hello World"
 ```
 
 # Output:
-![Echo](WEEK-1/EXP-1A/images/echo.png)
+![Echo](WEEK-1/EXP-1A/images/echo%24.png)
 
 ```bash
 # 16. Display home directory
@@ -131,7 +131,7 @@ echo $HOME
 ```
 
 # Output:
-![Home](WEEK-1/EXP-1A/images/echo$.png)
+![Home](WEEK-1/EXP-1A/images/echo%24.png)
 
 ```bash
 # 17. Basic calculator
@@ -147,7 +147,7 @@ lp file1
 ```
 
 # Output:
-![LP](WEEK-1/EXP-1A/images/lpfile.png)
+![LP](WEEK-1/EXP-1A/images/lp.png)
 
 ```bash
 # 19. Display manual of a command
