@@ -1,5 +1,6 @@
 # Operating-System-Lab-254G1A05Y2
 It is an operating system lab
+<<<<<<< HEAD
 # Experiment 1(a): Practicing Basic UNIX Commands
 
 ## Aim
@@ -368,3 +369,5 @@ chmod 740 file1
 
 ## Result
 Thus, the basic UNIX commands were practiced and their outputs were verified successfully.
+=======
+>>>>>>> 866e34c (Experiment-1a completed)
