@@ -18,7 +18,7 @@ date
 date +%D
 ```
 # Output:
-![Date](images/date%25d.png)
+![Date](images/date%d.png)
 
 ```bash
 # 3. Display time only
@@ -26,7 +26,7 @@ date +%T
 ```
 
 # Output:
-![Time](images/date%25t.png)
+![Time](images/date%t.png)
 
 ```bash
 # 4. Display year
@@ -34,7 +34,7 @@ date +%Y
 ```
 
 # Output:
-![Year](images/date%25y.png)
+![Year](images/date%y.png)
 
 ```bash
 # 5. Display hour
@@ -42,7 +42,7 @@ date +%H
 ```
 
 # Output:
-![Hour](images/date%25h.png)
+![Hour](images/date%h.png)
 
 ```bash
 # 6. Display current month calendar
